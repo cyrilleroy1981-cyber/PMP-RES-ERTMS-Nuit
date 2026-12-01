@@ -8,7 +8,7 @@
 :root{--bg:#02030a;--ui:#9aa6bd;--ui-dim:#5b6578;--amber:#e0a43a;--panel:#0a0d18;--line:#252c40}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ui);font:15px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;touch-action:none;user-select:none}
-#view{position:fixed;inset:0;overflow:hidden}
+#view{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden}
 #strip{position:absolute;left:0;top:0;will-change:transform;transform-origin:0 0}
 #strip img{display:block;width:100%;height:auto}
 #cursor{position:fixed;left:0;right:0;height:0;border-top:2px solid var(--amber);opacity:.75;pointer-events:none;z-index:5}
@@ -31,8 +31,8 @@ button{min-height:48px}
 .zb{width:56px;font-size:26px;padding:0;font-weight:600}
 #zl{align-self:center;min-width:44px;text-align:center;color:var(--ui-dim);font-size:13px;pointer-events:none}
 #bar .g{display:flex;gap:10px;align-items:center}
-#veil{position:fixed;inset:0;background:#000;opacity:0;pointer-events:none;z-index:20}
-.sheet{position:fixed;inset:0;z-index:30;background:#02030af2;overflow:auto;padding:18px;padding-top:max(18px,env(safe-area-inset-top,0px));touch-action:pan-y}
+#veil{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;background:#000;opacity:0;pointer-events:none;z-index:20}
+.sheet{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:30;background:#02030af2;overflow:auto;padding:18px;padding-top:max(18px,env(safe-area-inset-top,0px));touch-action:pan-y}
 .sheet[hidden]{display:none}
 .sheet .in{max-width:620px;margin:0 auto;display:grid;gap:14px}
 .sheet h1{margin:0;font-size:22px;color:#c3cbdc}
